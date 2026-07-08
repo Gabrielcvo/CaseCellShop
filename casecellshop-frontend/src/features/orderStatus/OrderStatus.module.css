@@ -1,0 +1,15 @@
+.order { padding: 20px; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
+.order p:first-child { margin-top: 0; }
+.title { margin: 0 0 4px; font-weight: 600; }
+
+.pending { border-left: 4px solid var(--warning); border-radius: 0 10px 10px 0; }
+.confirmed { border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; }
+.failed { border-left: 4px solid var(--danger); border-radius: 0 10px 10px 0; }
+
+.spinner {
+  display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px;
+  border: 2px solid var(--line); border-top-color: var(--warning); border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }

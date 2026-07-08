@@ -1,0 +1,19 @@
+.panel { padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+
+.head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.head h2 { margin: 0; font-size: 17px; font-weight: 600; }
+
+.close {
+  flex-shrink: 0; width: 28px; height: 28px; padding: 0;
+  border: 1px solid var(--line); border-radius: 6px; background: transparent;
+  font-size: 16px; line-height: 1; color: var(--muted); cursor: pointer;
+}
+.close:hover:not(:disabled) { color: var(--ink); border-color: var(--muted); }
+.close:disabled { opacity: 0.4; cursor: not-allowed; }
+.close:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.controls { display: flex; align-items: center; gap: 12px; margin: 16px 0 4px; flex-wrap: wrap; }
+.controls label { font-size: 14px; color: var(--muted); }
+.controls input { width: 80px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+
+.traceRef { font-size: 11.5px; font-family: ui-monospace, monospace; opacity: 0.75; margin-top: 4px; user-select: all; }

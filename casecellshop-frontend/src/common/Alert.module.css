@@ -1,0 +1,11 @@
+.alert {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 0 8px 8px 0;
+  font-size: 14px;
+  border-left: 3px solid;
+}
+.danger { background: var(--danger-bg); border-color: var(--danger); color: var(--danger); }
+.warning { background: var(--warning-bg); border-color: var(--warning); color: var(--warning); }
+.success { background: var(--success-bg); border-color: var(--success); color: var(--success); }
+.info { background: var(--paper); border-color: var(--muted); color: var(--ink); }
